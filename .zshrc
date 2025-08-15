@@ -104,8 +104,3 @@ export KUBE_EDITOR='code --wait'
 
 # Shortcut for kubectl -> k
 alias k='kubectl'
-
-export EDITOR='code --wait'
-export KUBE_EDITOR='code --wait'
-
-alias k='kubectl'
